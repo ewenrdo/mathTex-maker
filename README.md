@@ -27,6 +27,7 @@ Ce package requiert les dépendances LaTeX suivantes _(généralement incluses d
 - fontawesome5, tikz
 - listings, sectsty
 - helvet, fontenc
+- dsfont
 
 ## Licence
 
