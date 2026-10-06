@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{mathtex}[2026/09/12 v1.1.3 Composants personnalisés]
+\ProvidesPackage{mathtex}[2026/09/12 v1.1.4 Composants personnalisés]
 
 % Chargement des packages nécessaires
 \RequirePackage{xcolor}
@@ -340,3 +340,13 @@
 
 \newcommand{\toMesurable}{\xrightarrow{\text{\textcircled{\tiny m}}}}
 \newcommand{\indic}[1]{\mathds{1}_{#1}}
+
+\newcommand{\courseEnd}[1]{%
+  \par\noindent
+  {\color{primary}%
+    \leaders\hrule height 0.6ex depth -0.4ex\hfill
+    \quad{\bfseries #1}\quad
+    \leaders\hrule height 0.6ex depth -0.4ex\hfill
+  }%
+  \par
+}
