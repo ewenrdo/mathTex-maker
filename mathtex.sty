@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{mathtex}[2026/09/12 v1.1.2 Composants personnalisés]
+\ProvidesPackage{mathtex}[2026/09/12 v1.1.5 Composants personnalisés]
 
 % Chargement des packages nécessaires
 \RequirePackage{xcolor}
@@ -9,6 +9,7 @@
 \RequirePackage{fontawesome5}
 \RequirePackage{tikz}
 \RequirePackage{listings}
+\RequirePackage{dsfont}
 
 % Définition des couleurs
 \definecolor{primary}{RGB}{0,71,171}
@@ -307,10 +308,10 @@
 %%\]
 
 \newcommand{\function}[3]{
-    $#1 : \substack{#2 \\ #3}$
+    \ensuremath{#1 : \substack{#2 \\ #3}}
 }
 \newcommand{\functionSets}[2]{
-    $#1 : #2$
+    \ensuremath{#1 : #2}
 }
 
 
@@ -334,4 +335,18 @@
    {à}{{\text{\`{a}}}}1
    {ù}{{\text{\`{u}}}}1
    {ç}{{\text{\c{c}}}}1
+}
+
+
+\newcommand{\toMesurable}{\xrightarrow{\text{\textcircled{\tiny m}}}}
+\newcommand{\indic}[1]{\mathds{1}_{#1}}
+
+\newcommand{\courseEnd}[1]{%
+  \par\noindent
+  {\color{primary}%
+    \leaders\hrule height 0.6ex depth -0.4ex\hfill
+    \quad{\bfseries #1}\quad
+    \leaders\hrule height 0.6ex depth -0.4ex\hfill
+  }%
+  \par
 }
